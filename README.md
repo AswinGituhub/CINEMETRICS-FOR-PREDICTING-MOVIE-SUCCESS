@@ -110,7 +110,6 @@ streamlit run app/main.py
 ```
 Open your browser at `http://localhost:8501`.
 
----
 
 ## 📊 Model Evaluation Summary
 
@@ -131,7 +130,6 @@ Open your browser at `http://localhost:8501`.
 4. **Runtime (`runtime`)**: `0.0877`
 5. **Production Companies Count (`num_production_companies`)**: `0.0540`
 
----
 
-## 📜 Disclaimer
-This application is designed as a **decision-support tool** for academic demonstration. Predictions provide probabilistic estimates based on historical TMDb data and do not constitute a guarantee of commercial success.
+# CINEMETRICS-FOR-PREDICTING-MOVIE-SUCCESS
+CINEMETRICS is a machine learning-based movie success prediction system built with Python, Random Forest and Streamlit. It analyses historical TMDb movie data to predict potential commercial success before a movie's release.
