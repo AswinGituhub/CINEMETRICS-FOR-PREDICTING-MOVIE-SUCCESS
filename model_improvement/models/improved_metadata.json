@@ -1,0 +1,359 @@
+{
+    "model_name": "Tuned RandomForestClassifier",
+    "random_state": 42,
+    "n_samples_total": 3160,
+    "n_samples_train": 2528,
+    "n_samples_test": 632,
+    "historical_success_rate": 0.5668,
+    "metrics": {
+        "accuracy": 0.6535,
+        "precision": 0.6894,
+        "recall": 0.7067,
+        "f1_score": 0.6979,
+        "roc_auc": 0.6991,
+        "confusion_matrix": {
+            "tn": 160,
+            "fp": 114,
+            "fn": 105,
+            "tp": 253
+        },
+        "classification_report": {
+            "0": {
+                "precision": 0.6037735849056604,
+                "recall": 0.583941605839416,
+                "f1-score": 0.5936920222634509,
+                "support": 274.0
+            },
+            "1": {
+                "precision": 0.6893732970027248,
+                "recall": 0.7067039106145251,
+                "f1-score": 0.6979310344827586,
+                "support": 358.0
+            },
+            "accuracy": 0.6534810126582279,
+            "macro avg": {
+                "precision": 0.6465734409541926,
+                "recall": 0.6453227582269705,
+                "f1-score": 0.6458115283731047,
+                "support": 632.0
+            },
+            "weighted avg": {
+                "precision": 0.6522620294163393,
+                "recall": 0.6534810126582279,
+                "f1-score": 0.652738804501603,
+                "support": 632.0
+            }
+        }
+    },
+    "cross_validation": {
+        "cv_folds": 5,
+        "mean_accuracy": 0.6665,
+        "mean_f1": 0.7042,
+        "mean_roc_auc": 0.7199
+    },
+    "all_algorithms_cv": {
+        "Logistic Regression": {
+            "mean_cv_accuracy": 0.645960943920479,
+            "mean_cv_f1": 0.670741198978954,
+            "mean_cv_roc_auc": 0.7136228622697048
+        },
+        "Random Forest (Baseline)": {
+            "mean_cv_accuracy": 0.6605924940320119,
+            "mean_cv_f1": 0.6956906944034443,
+            "mean_cv_roc_auc": 0.7193838125344976
+        },
+        "Extra Trees": {
+            "mean_cv_accuracy": 0.6566375768011584,
+            "mean_cv_f1": 0.6803553502962588,
+            "mean_cv_roc_auc": 0.7141401643239265
+        },
+        "Gradient Boosting": {
+            "mean_cv_accuracy": 0.6653418385316793,
+            "mean_cv_f1": 0.7181059558514066,
+            "mean_cv_roc_auc": 0.7236427232417878
+        },
+        "HistGradientBoosting": {
+            "mean_cv_accuracy": 0.6760262982820022,
+            "mean_cv_f1": 0.7275734624635927,
+            "mean_cv_roc_auc": 0.7289318989285578
+        },
+        "Tuned Random Forest": {
+            "mean_cv_accuracy": 0.6665150862912379,
+            "mean_cv_f1": 0.7042183877399152,
+            "mean_cv_roc_auc": 0.7198605047920117
+        }
+    },
+    "hyperparameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 20,
+        "max_features": "log2",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 10,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "top_keywords": [
+        "duringcreditsstinger",
+        "based on novel",
+        "woman director",
+        "aftercreditsstinger",
+        "murder",
+        "dystopia",
+        "violence",
+        "independent film",
+        "revenge",
+        "3d",
+        "sport",
+        "biography",
+        "friendship",
+        "sequel",
+        "alien",
+        "new york",
+        "teenager",
+        "love",
+        "musical",
+        "los angeles",
+        "sex",
+        "london england",
+        "police",
+        "dying and death",
+        "suspense",
+        "family",
+        "prison",
+        "superhero",
+        "kidnapping",
+        "drug",
+        "high school",
+        "based on comic book",
+        "escape",
+        "daughter",
+        "world war ii",
+        "nudity",
+        "wedding",
+        "magic",
+        "serial killer",
+        "corruption"
+    ],
+    "top_production_companies": [
+        "Warner Bros.",
+        "Universal Pictures",
+        "Paramount Pictures",
+        "Twentieth Century Fox Film Corporation",
+        "Columbia Pictures",
+        "New Line Cinema",
+        "Relativity Media",
+        "Walt Disney Pictures",
+        "Metro-Goldwyn-Mayer (MGM)",
+        "Touchstone Pictures",
+        "Columbia Pictures Corporation",
+        "Village Roadshow Pictures",
+        "DreamWorks SKG",
+        "Regency Enterprises",
+        "Miramax Films",
+        "United Artists",
+        "TriStar Pictures",
+        "Dune Entertainment",
+        "Amblin Entertainment",
+        "Lionsgate",
+        "Fox Searchlight Pictures",
+        "Working Title Films",
+        "Fox 2000 Pictures",
+        "Canal+",
+        "New Regency Pictures",
+        "Dimension Films",
+        "Spyglass Entertainment",
+        "Screen Gems",
+        "Legendary Pictures",
+        "Summit Entertainment"
+    ],
+    "pre_release_features": [
+        "budget",
+        "runtime",
+        "num_genres",
+        "release_year",
+        "release_month",
+        "num_production_companies",
+        "num_keywords",
+        "num_production_countries",
+        "num_spoken_languages",
+        "log_budget",
+        "budget_to_runtime",
+        "log_budget_to_runtime",
+        "log_num_prod_companies",
+        "primary_genre",
+        "release_quarter",
+        "release_season",
+        "release_day_of_week",
+        "budget_category",
+        "runtime_category",
+        "genre_Action",
+        "genre_Adventure",
+        "genre_Animation",
+        "genre_Comedy",
+        "genre_Crime",
+        "genre_Documentary",
+        "genre_Drama",
+        "genre_Family",
+        "genre_Fantasy",
+        "genre_Foreign",
+        "genre_History",
+        "genre_Horror",
+        "genre_Music",
+        "genre_Mystery",
+        "genre_Romance",
+        "genre_Science_Fiction",
+        "genre_TV_Movie",
+        "genre_Thriller",
+        "genre_War",
+        "genre_Western",
+        "kw_duringcreditsstinger",
+        "kw_based_on_novel",
+        "kw_woman_director",
+        "kw_aftercreditsstinger",
+        "kw_murder",
+        "kw_dystopia",
+        "kw_violence",
+        "kw_independent_film",
+        "kw_revenge",
+        "kw_3d",
+        "kw_sport",
+        "kw_biography",
+        "kw_friendship",
+        "kw_sequel",
+        "kw_alien",
+        "kw_new_york",
+        "kw_teenager",
+        "kw_love",
+        "kw_musical",
+        "kw_los_angeles",
+        "kw_sex",
+        "kw_london_england",
+        "kw_police",
+        "kw_dying_and_death",
+        "kw_suspense",
+        "kw_family",
+        "kw_prison",
+        "kw_superhero",
+        "kw_kidnapping",
+        "kw_drug",
+        "kw_high_school",
+        "kw_based_on_comic_book",
+        "kw_escape",
+        "kw_daughter",
+        "kw_world_war_ii",
+        "kw_nudity",
+        "kw_wedding",
+        "kw_magic",
+        "kw_serial_killer",
+        "kw_corruption",
+        "comp_Warner_Bros.",
+        "comp_Universal_Pictures",
+        "comp_Paramount_Pictures",
+        "comp_Twentieth_Century_Fox_Film_Corporation",
+        "comp_Columbia_Pictures",
+        "comp_New_Line_Cinema",
+        "comp_Relativity_Media",
+        "comp_Walt_Disney_Pictures",
+        "comp_Metro-Goldwyn-Mayer_(MGM)",
+        "comp_Touchstone_Pictures",
+        "comp_Columbia_Pictures_Corporation",
+        "comp_Village_Roadshow_Pictures",
+        "comp_DreamWorks_SKG",
+        "comp_Regency_Enterprises",
+        "comp_Miramax_Films",
+        "comp_United_Artists",
+        "comp_TriStar_Pictures",
+        "comp_Dune_Entertainment",
+        "comp_Amblin_Entertainment",
+        "comp_Lionsgate",
+        "comp_Fox_Searchlight_Pictures",
+        "comp_Working_Title_Films",
+        "comp_Fox_2000_Pictures",
+        "comp_Canal+",
+        "comp_New_Regency_Pictures",
+        "comp_Dimension_Films",
+        "comp_Spyglass_Entertainment",
+        "comp_Screen_Gems",
+        "comp_Legendary_Pictures",
+        "comp_Summit_Entertainment",
+        "is_english",
+        "major_studio",
+        "is_us_production",
+        "is_holiday_season",
+        "is_weekend_release"
+    ],
+    "top_features": [
+        {
+            "clean_feature": "Num Keywords",
+            "importance": 0.06323057780851622
+        },
+        {
+            "clean_feature": "Budget To Runtime",
+            "importance": 0.056126275042269566
+        },
+        {
+            "clean_feature": "Log Budget To Runtime",
+            "importance": 0.052589985040641184
+        },
+        {
+            "clean_feature": "Release: year",
+            "importance": 0.052497123224694235
+        },
+        {
+            "clean_feature": "Log Budget",
+            "importance": 0.04697750671320712
+        },
+        {
+            "clean_feature": "Budget",
+            "importance": 0.04448476994098011
+        },
+        {
+            "clean_feature": "Runtime",
+            "importance": 0.03830719088756624
+        },
+        {
+            "clean_feature": "Num Production Companies",
+            "importance": 0.0232892582372531
+        },
+        {
+            "clean_feature": "Log Num Prod Companies",
+            "importance": 0.022934654193548953
+        },
+        {
+            "clean_feature": "Release: month",
+            "importance": 0.022331310611237363
+        },
+        {
+            "clean_feature": "Num Genres",
+            "importance": 0.018314062707269894
+        },
+        {
+            "clean_feature": "Major Studio",
+            "importance": 0.016606744168630956
+        },
+        {
+            "clean_feature": "Num Spoken Languages",
+            "importance": 0.01468917075362419
+        },
+        {
+            "clean_feature": "Num Production Countries",
+            "importance": 0.013643213527210091
+        },
+        {
+            "clean_feature": "Primary: genre_Horror",
+            "importance": 0.013049667139533894
+        }
+    ]
+}

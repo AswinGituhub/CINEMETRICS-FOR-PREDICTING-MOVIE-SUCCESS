@@ -1,0 +1,147 @@
+{
+    "model_name": "RandomForestClassifier",
+    "random_state": 42,
+    "n_samples_total": 3160,
+    "n_samples_train": 2528,
+    "n_samples_test": 632,
+    "historical_success_rate": 0.5668,
+    "metrics": {
+        "accuracy": 0.6155,
+        "precision": 0.6611,
+        "recall": 0.6592,
+        "f1_score": 0.6601,
+        "roc_auc": 0.6546,
+        "confusion_matrix": {
+            "tn": 153,
+            "fp": 121,
+            "fn": 122,
+            "tp": 236
+        },
+        "classification_report": {
+            "0": {
+                "precision": 0.5563636363636364,
+                "recall": 0.5583941605839416,
+                "f1-score": 0.5573770491803278,
+                "support": 274.0
+            },
+            "1": {
+                "precision": 0.6610644257703081,
+                "recall": 0.659217877094972,
+                "f1-score": 0.6601398601398601,
+                "support": 358.0
+            },
+            "accuracy": 0.615506329113924,
+            "macro avg": {
+                "precision": 0.6087140310669723,
+                "recall": 0.6088060188394568,
+                "f1-score": 0.6087584546600939,
+                "support": 632.0
+            },
+            "weighted avg": {
+                "precision": 0.6156719949199473,
+                "recall": 0.615506329113924,
+                "f1-score": 0.6155876288061389,
+                "support": 632.0
+            }
+        }
+    },
+    "cross_validation": {
+        "cv_folds": 5,
+        "mean_accuracy": 0.6389,
+        "std_accuracy": 0.0099,
+        "mean_f1": 0.6855,
+        "std_f1": 0.0086,
+        "mean_roc_auc": 0.6888,
+        "std_roc_auc": 0.0142,
+        "fold_accuracies": [
+            0.6503,
+            0.6282,
+            0.6377,
+            0.6282,
+            0.6503
+        ]
+    },
+    "hyperparameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 5,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "top_features": [
+        {
+            "clean_feature": "Num Keywords",
+            "importance": 0.11495378110086692
+        },
+        {
+            "clean_feature": "Budget",
+            "importance": 0.11389228871537596
+        },
+        {
+            "clean_feature": "Release: year",
+            "importance": 0.10650295737249306
+        },
+        {
+            "clean_feature": "Runtime",
+            "importance": 0.08770379945215123
+        },
+        {
+            "clean_feature": "Num Production Companies",
+            "importance": 0.053965012671279254
+        },
+        {
+            "clean_feature": "Release: month",
+            "importance": 0.04608511135766312
+        },
+        {
+            "clean_feature": "Num Genres",
+            "importance": 0.03875718928453314
+        },
+        {
+            "clean_feature": "Num Spoken Languages",
+            "importance": 0.03025735045543404
+        },
+        {
+            "clean_feature": "Major Studio",
+            "importance": 0.02963201545549399
+        },
+        {
+            "clean_feature": "Num Production Countries",
+            "importance": 0.02565399587353828
+        }
+    ],
+    "pre_release_features": [
+        "budget",
+        "runtime",
+        "primary_genre",
+        "num_genres",
+        "release_year",
+        "release_month",
+        "release_quarter",
+        "release_season",
+        "release_day_of_week",
+        "is_english",
+        "major_studio",
+        "num_production_companies",
+        "num_keywords",
+        "is_us_production",
+        "num_production_countries",
+        "num_spoken_languages",
+        "budget_category",
+        "runtime_category"
+    ]
+}
