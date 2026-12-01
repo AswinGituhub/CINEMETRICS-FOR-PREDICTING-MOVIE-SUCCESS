@@ -1,9 +1,22 @@
+
+# Python virtual environments
+venv/
+venvenv/
+venvvenv/
+.venv/
+
+# Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
+*.pyc
+
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# VS Code
 .vscode/
-.idea/
-*.joblib
-*.log
+
+# OS files
 .DS_Store
